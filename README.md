@@ -6,6 +6,10 @@ A full-stack web app that turns a candidate's saved profile and a target job des
 
 I built it to learn core AI-engineering skills hands-on: structured-output prompting, prompt design for controlled rewriting, and guardrails that stop an LLM from inventing facts.
 
+<p align="center">
+  <img src="afnocv-screenshot.webp" alt="AFNOCV landing page: tailor your resume to every job" width="100%"/>
+</p>
+
 ## Features
 
 - **Profile once, reuse everywhere.** Users save education, experience, projects, skills, certifications and languages in a normalized MySQL schema (13 tables).
